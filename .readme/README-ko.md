@@ -140,7 +140,7 @@ required host build: 5277
 
 ### Roadmap
 
-구현된 기능은 위 내용과 Roadmap의 체크된 항목이 기준입니다. 심화 번들 및 AAB 분석 등의 계획은 Roadmap에서 관리하며, 체크되지 않은 항목은 현재 기능이 아닙니다.
+구현된 기능은 위 내용과 Roadmap의 체크된 항목이 기준입니다.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Inspector/blob/master/ROADMAP.md)
 

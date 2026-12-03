@@ -140,7 +140,7 @@ required host build: 5277
 
 ### Roadmap
 
-Реализованные возможности — это описанное выше и отмеченные пункты Roadmap; запланированные работы, такие как углублённый анализ наборов и AAB, ведутся в Roadmap, а неотмеченные пункты не являются текущими возможностями.
+Реализованные возможности - это описанное выше и отмеченные пункты Roadmap.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Inspector/blob/master/ROADMAP.md)
 

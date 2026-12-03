@@ -140,7 +140,7 @@ The current version performs read-only inspection only: there is no install butt
 
 ### Roadmap
 
-The capabilities above and the checked Roadmap items reflect what is implemented; planned work such as deeper bundle and AAB analysis is tracked in the Roadmap, and unchecked items are not current capabilities.
+The capabilities above and the checked Roadmap items reflect what is implemented.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Inspector/blob/master/ROADMAP.md)
 

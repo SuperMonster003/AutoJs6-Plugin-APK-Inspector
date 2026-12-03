@@ -140,7 +140,7 @@ La version actuelle n'effectue qu'une inspection en lecture seule : aucun bouton
 
 ### Roadmap
 
-Les capacités ci-dessus et les éléments cochés de la Roadmap reflètent l'existant ; les travaux prévus, tels que l’analyse approfondie des bundles et des AAB, sont suivis dans la Roadmap, et les éléments non cochés ne sont pas des capacités actuelles.
+Les capacités ci-dessus et les éléments cochés de la Roadmap reflètent l'existant.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Inspector/blob/master/ROADMAP.md)
 

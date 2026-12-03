@@ -140,7 +140,7 @@ required host build: 5277
 
 ### Roadmap
 
-実装済みの機能は上記とRoadmapのチェック済み項目のとおりです. バンドルとAAB解析の深化などの計画はRoadmapで管理しており, 未チェック項目は現在の機能ではありません.
+実装済みの機能は上記とRoadmapのチェック済み項目のとおりです.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Inspector/blob/master/ROADMAP.md)
 

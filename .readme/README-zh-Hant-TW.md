@@ -140,7 +140,7 @@ required host build: 5277
 
 ### Roadmap
 
-已實現能力以上文與 Roadmap 勾選條目為準; 集合包與 AAB 深化等後續計畫集中維護在 Roadmap 中, 未勾選條目不代表目前版本已支援.
+已實現能力以上文與 Roadmap 勾選條目為準.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Inspector/blob/master/ROADMAP.md)
 

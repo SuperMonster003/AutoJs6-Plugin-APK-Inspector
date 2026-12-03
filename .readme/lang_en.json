@@ -83,7 +83,7 @@
   "h3_plugin_interface": "Plugin interface",
   "p_plugin_interface": "The host (AutoJs6) discovers and invokes the plugin through the following identities, provided here for plugin and host developers",
   "p_plugin_scope": "The current version performs read-only inspection only: there is no install button, install permission, or package installer, the source file is never modified, and directories are never enumerated. V4 uses only the exact host-derived `.idsig` candidate, copies its bounded read-only descriptor into a private snapshot, and closes the host session immediately after staging. On compatible hosts, host file-information capability v1 can append a bounded localized summary bound to the analyzed source SHA-256 to the existing APK information dialog, while the full Activity report remains available. A missing, disabled, old, incompatible, or failing plugin leaves the base dialog unchanged and the host silently uses its normal fallback.",
-  "p_roadmap": "The capabilities above and the checked Roadmap items reflect what is implemented; planned work such as deeper bundle and AAB analysis is tracked in the Roadmap, and unchecked items are not current capabilities",
+  "p_roadmap": "The capabilities above and the checked Roadmap items reflect what is implemented",
   "h3_release_history": "Release history",
   "h5_for_more_release_history": "Full history",
   "h3_build": "Build",

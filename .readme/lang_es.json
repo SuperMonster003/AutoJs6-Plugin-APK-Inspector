@@ -83,7 +83,7 @@
   "h3_plugin_interface": "Interfaz del plugin",
   "p_plugin_interface": "El anfitrión (AutoJs6) descubre e invoca el plugin mediante las siguientes identidades, indicadas aquí para desarrolladores de plugins y de anfitriones",
   "p_plugin_scope": "La versión actual solo realiza inspección de solo lectura: no hay botón de instalación, permiso de instalación ni instalador de paquetes, el archivo original nunca se modifica y no se enumeran directorios. V4 usa únicamente el candidato `.idsig` exacto derivado por el anfitrión, copia su descriptor acotado de solo lectura a una instantánea privada y cierra la sesión del anfitrión inmediatamente después. En hosts compatibles, la capacidad v1 de información de archivos del host puede añadir al diálogo existente de información APK un resumen localizado y acotado, vinculado al SHA-256 del origen analizado, mientras el informe Activity completo sigue disponible. Si el plugin falta, está desactivado, es antiguo, incompatible o falla, el diálogo base no cambia y el host usa silenciosamente su alternativa normal.",
-  "p_roadmap": "Las capacidades anteriores y los elementos marcados de la Roadmap reflejan lo implementado; el trabajo previsto, como un análisis más profundo de bundles y AAB, se registra en la Roadmap, y los elementos sin marcar no son capacidades actuales",
+  "p_roadmap": "Las capacidades anteriores y los elementos marcados de la Roadmap reflejan lo implementado",
   "h3_release_history": "Historial de versiones",
   "h5_for_more_release_history": "Historial completo",
   "h3_build": "Compilación",
