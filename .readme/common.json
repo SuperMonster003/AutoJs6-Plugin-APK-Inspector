@@ -3,7 +3,7 @@
   "icon_alt": "autojs6-plugin-apk-inspector-ic-launcher",
   "license_url": "{{ repo_url }}/blob/master/LICENSE",
   "repo_slug": "SuperMonster003/AutoJs6-Plugin-APK-Inspector",
-  "docs_autojs6_url": "https://docs.autojs6.com",
+  "docs_autojs6_url": "https://supermonster003.github.io/AutoJs6-Documentation",
   "plugin_action": "org.autojs.plugin.EXPLORER_ACTION",
   "plugin_execute_action": "org.autojs.plugin.EXPLORER_ACTION_EXECUTE",
   "plugin_id": "apk-inspector",

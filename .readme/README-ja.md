@@ -193,7 +193,7 @@ READMEとCHANGELOGは, .readme/ と .changelog/ のJSON言語ソースとテン�
 
 ### 関連リンク
 
-- AutoJs6ドキュメント: https://docs.autojs6.com
+- AutoJs6ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - Androidの安全なファイル共有: https://developer.android.com/training/secure-file-sharing
 
 

@@ -193,7 +193,7 @@ Les fichiers README et CHANGELOG sont générés par .python/generate_markdown.p
 
 ### Liens
 
-- Documentation AutoJs6: https://docs.autojs6.com
+- Documentation AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Partage de fichiers sécurisé Android: https://developer.android.com/training/secure-file-sharing
 
 
